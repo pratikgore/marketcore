@@ -1,5 +1,6 @@
 {
-    "cmake.sourceDirectory": "/home/pgore/workspace/marketcore",
+    "cmake.sourceDirectory": "${workspaceFolder}",
+    "cmake.cmakePath": "cmake",
     "cmake.configureSettings": {
         "MC_ENABLE_LOGGING": true
     },
